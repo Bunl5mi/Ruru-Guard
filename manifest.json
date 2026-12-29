@@ -1,0 +1,11 @@
+{
+  "display_name": "Ruru Guard · 兔兔请求守护",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Ruru",
+  "version": "1.0.0",
+  "auto_update": true
+}

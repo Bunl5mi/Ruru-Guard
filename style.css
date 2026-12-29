@@ -1,0 +1,22 @@
+#ruru-guard{font-family:-apple-system,BlinkMacSystemFont,sans-serif;color:#e8e8e8;font-size:13px;line-height:1.6;text-align:left;letter-spacing:.02em;--rg-accent:#c6c7ca}
+#ruru-guard *{box-sizing:border-box}
+#ruru-guard [hidden]{display:none!important}
+#ruru-guard button{appearance:none;-webkit-appearance:none;background:#222326;color:#e6e6e6;border:1px solid #3b3c40;border-radius:0;padding:9px 12px;font:inherit;cursor:pointer;touch-action:manipulation;text-shadow:none;box-shadow:none;min-height:36px}
+#ruru-guard button:active{background:#393a3f}
+#ruru-guard #rg-float{position:fixed;right:env(safe-area-inset-right,0px);top:38%;z-index:2147483000;min-width:37px;min-height:34px;padding:7px 6px;color:var(--rg-accent);background:rgba(23,24,27,.94);border-right:0;font-size:11px;font-weight:600;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+#ruru-guard[data-state=active]{--rg-accent:#a9d4bf}
+#ruru-guard[data-state=warn]{--rg-accent:#eec399}
+#ruru-guard #rg-panel{position:fixed;z-index:2147483001;top:max(12px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));width:min(355px,calc(100vw - 20px));max-height:calc(100vh - 40px);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 24px);overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:#17181b;border:1px solid #393a3e;padding:18px;border-radius:0;box-shadow:0 12px 38px #0005;color:#e8e8e8}
+#ruru-guard header{display:flex;align-items:center;justify-content:space-between;padding-bottom:13px;border-bottom:1px solid #35363a}
+#ruru-guard header strong{display:block;font-size:15px;letter-spacing:.16em;color:#ededed}
+#ruru-guard header small{display:block;font-size:10px;color:#909197;margin-top:3px;letter-spacing:.1em}
+#ruru-guard #rg-state{padding:14px 0 8px;color:var(--rg-accent);font-size:14px;font-weight:600}
+#ruru-guard #rg-data{white-space:pre-line;font-size:12px;line-height:2;color:#c6c7cc;font-variant-numeric:tabular-nums}
+#ruru-guard #rg-hint{padding:10px 0;color:#a4a5ab;font-size:11px;line-height:1.7}
+#ruru-guard .rg-label{border-top:1px solid #35363a;padding-top:12px;color:#a7a8ae;letter-spacing:.13em;font-size:11px}
+#ruru-guard #rg-log{margin:8px 0 12px;padding:10px;background:#101113;white-space:pre-wrap;word-break:break-word;border:1px solid #2b2c30;color:#b6b7bd;font:11px/1.8 ui-monospace,monospace;max-height:160px;overflow:auto;border-radius:0}
+#ruru-guard .rg-actions{display:grid;grid-template-columns:1.2fr 1.2fr .8fr;gap:6px}
+#ruru-guard .rg-actions button{padding:8px 2px;font-size:12px}
+#ruru-guard #rg-copy{background:#e0e0e0;color:#17181b}
+#ruru-guard #rg-text{display:block;width:100%;height:110px;margin-top:10px;background:#101113;color:#ddd;border:1px solid #38393d;border-radius:0;font-size:16px}
+#ruru-guard #rg-tip{font-size:11px;color:#a9d4bf;margin-top:8px}

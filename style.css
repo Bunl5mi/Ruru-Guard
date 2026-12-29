@@ -11,9 +11,14 @@
 #ruru-guard header strong{display:block;font-size:15px;letter-spacing:.16em;color:#ededed}
 #ruru-guard header small{display:block;font-size:10px;color:#909197;margin-top:3px;letter-spacing:.1em}
 #ruru-guard #rg-state{padding:14px 0 8px;color:var(--rg-accent);font-size:14px;font-weight:600}
-#ruru-guard #rg-data,#ruru-guard #rg-network{white-space:pre-line;font-size:12px;line-height:1.85;color:#c6c7cc;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#ruru-guard #rg-data,#ruru-guard #rg-network,#ruru-guard #rg-stream{white-space:pre-line;font-size:12px;line-height:1.85;color:#c6c7cc;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 #ruru-guard #rg-data{padding-bottom:12px}
-#ruru-guard #rg-network{padding:8px 0 2px;color:#bdcccf}
+#ruru-guard #rg-network{padding:8px 0 12px;color:#bdcccf}
+#ruru-guard #rg-stream{padding:8px 0 4px;color:#bdd4c8}
+#ruru-guard #rg-wake-state{font-size:11px;padding:9px 0;color:#b5b7be}
+#ruru-guard .rg-tools{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}
+#ruru-guard .rg-tools button{font-size:11px;min-height:35px;padding:7px 3px;background:#1c1d20;color:#c2c4ca}
+#ruru-guard .rg-tools button:disabled{opacity:.45;cursor:default}
 #ruru-guard #rg-toggle{width:100%;font-size:11px;min-height:34px;color:#b9bbc0;background:#1c1d20;margin:0 0 14px;padding:7px 10px}
 #ruru-guard #rg-hint{padding:10px 0;color:#a4a5ab;font-size:11px;line-height:1.7}
 #ruru-guard .rg-label{border-top:1px solid #35363a;padding-top:12px;color:#a7a8ae;letter-spacing:.13em;font-size:11px}
